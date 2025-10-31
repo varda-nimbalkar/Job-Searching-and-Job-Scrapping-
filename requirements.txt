@@ -1,0 +1,8 @@
+streamlit
+selenium
+webdriver-manager
+chromedriver-autoinstaller
+pandas
+psycopg2-binary
+requests
+streamlit-option-menu
